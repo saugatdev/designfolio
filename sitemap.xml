@@ -1,10 +1,40 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOURDOMAIN.com/about.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://YOURDOMAIN.com/blogs.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://YOURDOMAIN.com/case-studies.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://YOURDOMAIN.com/experience.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://YOURDOMAIN.com/hackathons.html</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://YOURDOMAIN.com/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://YOURDOMAIN.com/programs.html</loc><lastmod>2026-12-21</lastmod></url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/about.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/blogs.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/case-studies.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/experience.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/hackathons.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
+    <url>
+        <loc>https://www.saugat-ghimire.com.np/programs.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+
 </urlset>
